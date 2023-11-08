@@ -14,5 +14,7 @@
 
 [[Appendix E: Flashing a Bootloader]]
 
+[[Appendix F: Sideloading the Adept into VIA]]
+
 # Legal
 [[GNU Free Documentation License]]
