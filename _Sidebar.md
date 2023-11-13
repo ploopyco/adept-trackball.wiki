@@ -12,9 +12,7 @@
 
 [[Appendix D: QMK Firmware Programming]]
 
-[[Appendix E: Flashing a Bootloader]]
-
-[[Appendix F: Sideloading the Adept into VIA]]
+[[Appendix E: Sideloading the Adept into VIA]]
 
 # Legal
 [[GNU Free Documentation License]]
