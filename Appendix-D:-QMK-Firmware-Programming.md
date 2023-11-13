@@ -20,20 +20,6 @@ Whenever you see that, use the following syntax:
 
 and you'll be fine.
 
-## Flashing a bootloader
-
-You only need to flash a bootloader if you're building a Ploopy device from scratch, or if your bootloader has become corrupted in some way.
-
-[Follow the steps in QMK's flashing guide](https://beta.docs.qmk.fm/using-qmk/guides/keyboard-building/isp_flashing_guide). You may require hardware that we don't provide, such as an Arduino device.
-
-You'll require the following fuse settings when programming the bootloader:
-
-| Fuse     | Setting     |
-|----------|-------------|
-| Low      | `0x5E`      |
-| High     | `0x99`      |
-| Extended | `0xC3`      |
-
 ## Building the Ploopy device firmware
 
 With your terminal window open and pointed at your QMK build environment, compile the firmware with the following command:
@@ -54,7 +40,7 @@ Putting the Ploopy device into bootloader mode is very easy.
 
 1. Unplug it from your computer.
 2. Open it by removing the screws in the base and removing the top.
-3. Look for a pair of vias (gold-plated holes) on the board. They should be quite close to the `Licensed under the CERN OHL-V2 S` notice. One hole is square, and one hole is be round.
+3. Look for a pair of vias (gold-plated holes) on the board. You can see where they're located [in this photo](https://ploopy.co/wp-content/uploads/2023/11/boot.jpg).
 4. Get a paper clip (non-insulated, i.e. no plastic shit covering it) or a pair of tweezers, or some wire. Whatever you've got on hand that's metal.
 5. Stick the paper clip or tweezers into the holes. You're trying to form an electrical connection between the two holes.
 6. While you've got the two vias connected with your metal bridge, plug the Ploopy device into your computer.
