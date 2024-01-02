@@ -12,7 +12,5 @@
 
 [[Appendix D: QMK Firmware Programming]]
 
-[[Appendix E: Sideloading the Adept into VIA]]
-
 # Legal
 [[GNU Free Documentation License]]
