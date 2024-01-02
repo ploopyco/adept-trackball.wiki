@@ -1,4 +1,5 @@
 
+
 # BEFORE YOU DO ANYTHING, READ THIS FIRST.
 
 **Do not flash new firmware until you've verified that the electronics are all working.**
@@ -156,3 +157,14 @@ Congrats, you finished building the Ploopy Adept Trackball!
 
 It's done! Love it, use it, but don't you dare abuse it!
 
+## FAQ
+
+#### Some buttons seem "sticky", or are too low, or are permanently clicking. What do I do?
+
+Sometimes, the buttons on the Top need to be adjusted so that the distance between the button and the switch on the PCB are correct. You can do this either when the Top is installed or when it's removed.
+
+The buttons can be adjusted quite far without breaking, but still, **do this slowly**. Don't move the buttons too far at one time.
+
+[A video of how to adjust the Top when the Top is removed is available here.](https://imgur.com/2l5EsTi) This is the recommended route as it has the lowest possibility of damaging the Top.
+
+[A video of how to adjust the Top when the Top is installed is available here.](https://imgur.com/OqEk2X5) This is only recommended if you have the capability of reprinting your own Top in case you break this one.
