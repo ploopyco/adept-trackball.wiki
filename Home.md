@@ -2,6 +2,6 @@ So, you want to build a Ploopy Adept Trackball, eh? Or, maybe you want to replac
 
 **Bought a kit and itching to get it built?** --> Get started by going to [[Ploopy Adept Trackball Kit Assembly]].
 
-**Looking to purchase a kit with everything you need to build a set of Ploopy Headphones?** --> [Check out the Ploopy store](https://ploopy.co/product-category/trackball/adept/).
+**Looking to purchase a kit with everything you need to build your own Ploopy Adept?** --> [Check out the Ploopy store](https://ploopy.co/product-category/trackball/adept/).
 
 **Building a Ploopy Adept Trackball from scratch?** --> Get started by going to [[Appendix A: Printed circuit boards]].
