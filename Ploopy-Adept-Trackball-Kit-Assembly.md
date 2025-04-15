@@ -83,19 +83,25 @@ Before soldering:
 - The Sensor Cap doesn't snap onto the PMW-3360 optic. It "floats" on top of the optic for now. Once fully assembled, the Sensor Cap will be securely held down.
 - The position of the Sensor Cap doesn't precisely matter for the moment. Just try to get it roughly centered on the optic.
 
-## Step 9: Place the Top onto the Base
+## Step 9: "Exercise" each button on the Top
+
+- When the Top comes off the printer, the buttons can sometimes be a bit tight, which will result in stuck buttons.
+- Fixing this is easy. Place the Top on a flat surface (as if you were using the Adept when it's fully assembled). Then, depress one of the buttons all the way until it stops moving (it will be limited by a few tabs that stop it from moving too far). Do this repeatedly until the button movement feels smooth (three or four times). It may sound scratchy, but it shouldn't stick.
+- Repeat this for all six buttons.
+
+## Step 10: Place the Top onto the Base
 
 ![top placed](https://lh3.googleusercontent.com/pw/AIL4fc_EQRIgonn-6qqwASgfX-E2CL5mis4GArH4WeHOLyyr2cJFlKm2lOMHlquGJQa8TvKmSfYe7aULWrn_fhZ43kTjftY9IfzSpCQt6MBi0ku9eH_pyBy-SwqUeKvpBJspaf2zA5mBB_ChBrbo_lr0RWKQ=w1033-h775-s-no?authuser=0)
 
 - If necessary, adjust the position of the Sensor Cap as you're lowering the Top onto the Base.
 
-## Step 10: Screw the Base into the Top
+## Step 11: Screw the Base into the Top
 
 ![screws being drive into bottom](https://lh3.googleusercontent.com/pw/AIL4fc9Z5X1b7N9FT5oQeCQG5j5ItdGgg55qI5fjF87RnUjwaUGx_Ijgw6UlwNRC46gmqmnXdT26Cm-n6W-Z1Va8gYGIWzH1oOKrTD7P0ebvwt_lhH6QehKJkve643MZQobipO6AMt6u0rU1-7u2h-URjyoj=w1033-h775-s-no?authuser=0)
 
 - Go slowly as you drive screws during this step. When you feel significant resistance, **stop**.
 
-## Step 11: Prepare bearing press jig
+## Step 12: Prepare bearing press jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fcHifwU-lceEx1MLBdimwCm6YiIihikVyH3o47rS98Kh0aqGivpEWOL1eh6f2ibLkXw1d3fMRY59Sdsr3q6CPVXu1lPp6L0VYicMQjhEkzmbeZhL7hxrkcK6QJq7s_bKvyd2hAVz7fV529o8yORZbG=s969-no?authuser=0)
 
 Prepare the following components:
@@ -104,27 +110,27 @@ Prepare the following components:
 - 3x roller bearing
 - 3x roller bearing dowel
 
-## Step 12: Insert roller bearing and roller bearing dowel into bearing
+## Step 13: Insert roller bearing and roller bearing dowel into bearing
 
 ![press jig ](https://lh3.googleusercontent.com/pw/ACtC-3fRT6fulgpn47hSmfqh7kCG2iNbNzv_x9CD6Zf1nxVRncDQu5ytk1cDuZFMIYnj_wwY0HwsVe3UukCv6-x9x2GiOXHWvwtCeBj57Src-WgTk7csrvDrtiUCFy6ahzs6LfD9mK1mJ34lM7AamE3TEte2=s969-no?authuser=0)
 
-## Step 13: Press the bearing press jig together
+## Step 14: Press the bearing press jig together
 ![](https://lh3.googleusercontent.com/pw/ACtC-3d8_AnAnkjIbIy7z6Q8JS7EZJ8dG0vs0KRHT8hP5Rz-Dxz9qb992tmbLi10SfHgHt7-vNjDeKbpwyhoTiD8J3Tb9qNSTWhlCfKPTFQv-HdQ2HCkcNNwnsLWk5u_mlPgqrjlei9TVceGlfCAmZrfqRcK=s969-no?authuser=0)
 
 This may require a surprising amount of force. Try your best not to bend the roller bearing dowel, but if you do, there should be spares with your kit parts.
 
-## Step 14: Remove bearing from bearing press jig and repeat
+## Step 15: Remove bearing from bearing press jig and repeat
 ![](https://lh3.googleusercontent.com/tDT3xaB105S_s87Qs_729WFTWj3YVGqZBMyM6iDCvnXjb93gdMC2k8QVjuNm4xRo3OSPbs94wE8G5tSKz1lqxZZ5-lh6UbCnuZe-MK3Kw9_pmYj7oO-aeVz_lP5aVHtzvQfxXNqiQHqFckddRPZ7VWgzCURwY6DpRRASEitkvFmKcn7hbTt7kUHNXZXzxy1Q85U6vun5VZ54P84xDU0AASsqPj1Sfo1P1E83_K9xhSASliFd4qUPL03XtejmRMNGbASAVO8zUBVn6qWFMMgayJRpsnYq225TEktqEpgv4raeZYyNVhL2YepfmQtKoReyFExeRNz5oGlZ_1_iae8KhKnmK5ZHMyTMw_sNZxUyghzEZFbSMm4WZmmP96-XFdSv8IPMjv1CdUFhDpP6b1d8i_jpPMLMG0aFzMoRkyX_rh_DVdpG-CoM8lZlMsRwT2vy5H_Mrju9At7a2Vn-8OcLs9hELAUmqgOrlJqwhCLgJIHXSz_XuLG6RlBsJFUvVIGreR_8YOS84lU0DatIqockhYvJ9leT-xbO6w4AAdo6da0DMW818BTXIWRd3CkjlZjSsOjymYaTJSu6U-doglnrrqr51DS-OgIfZyq91sJucVUwqT3Ow5oQNEz3bMi55IMBPmDCaZGBjtPXv2GHKi1JS3S3DLBxBqjAz4_rcqw8JLPRsrGSZZjimy4oNaNOUklme6bmEeaBL7sQ3AkBsnBNFKKWD2uyHxDNFZuQxT66FmiCf3M=w1454-h969-no)
 
 At the end, all of your bearings should look like this.
 
-## Step 15: Insert roller bearings into the Top
+## Step 16: Insert roller bearings into the Top
 ![](https://lh3.googleusercontent.com/XnP0djOr1WwefBp4rDly1YdNyW2AQhd-coKtscZKv4xwLYQmJh_O-Yihrh0kl4qVAVJzwqvUfclbO-AARVt4Oj-sKAitXEjXrTa9eQkSTTAPYWJnLc7gkS8j-tN1GtmaKbSNINXwkJ6ZZMrajByS7vWSRSjNuC8hHUd_JKAmnY9irJVoUA94iEWYrB4KBVxBaU0esIEXEof3rUggpv_uvVDYDBlDYpmaFRC0tnzvHJRxh-NW0WDAP2H9yjmCHNOmo04t-DF5EK2o4DYGlYeZ-amr1TsrGEmFdWtrc61bnUenfm0Ulv03gWHOZauP4YzcY2UQReYbF-dNYhlvbFwStHIYuEG4NqCsLKivuc42vBo89eCMaUe34BptrLVSyakLd0pp4gIjZql1-fCpfeGk4Gql2eRTs9QVwKzJsBwZdpzvZLcKFdvOpXAkSpD-GL50yMmYE74fzZa5wMb_8JUfeaLCtKLGSdMXIuDj7CgYarGZHs0hIhD-ACPOcFSUXrhXLrK4qHVwiHV3OXJ99RrEamD6_zqgOKKweBi3jInbRoLBHl9HRzRL9QureF2lYC0jbQuoM6jrkkHSKEcjGtVyIJyOfErP4hwQwMo2PbWC-OmimmXa6t3s9LkQxW-vgFXw4GfPPEDDSHsh99zX4VRnrvDOXaqatlAfMJVqVTLfOBUb8dkteuhFbpbdQH0xvRvradtn3gbNgk3ScUEUsCPk_RUCHkUBFVKLJzOjqXzPIXoa03s=w1454-h969-no)
 
 - Ensure that the bearings are pressed all the way into the case. If the bearings aren't seated all the way, there's a good chance that the ball will become badly scratched.
 - Needle nose pliers or some similar tool can be used to ensure that the bearing is fully seated.
 
-## Step 16: Prepare the Friction Pads
+## Step 17: Prepare the Friction Pads
 
 ![body and friction pads](https://lh3.googleusercontent.com/pw/AIL4fc-ubZ-emcpyggq24CCyxfvzE6jKMQSZNqjEauKzWoBAORulF75JEtY2P1fVX129CNmYUr__yCw6qi1IFuqdWPJJ50RiYD_F4nk2iav3m2EWq4Jetg_4y8wktTatnZUBbUZ4C6wOpHelmsSFh7Pg7Mo5=w1033-h775-s-no?authuser=0)
 
@@ -133,44 +139,37 @@ Prepare the following components:
 - Adept body
 - 4x Friction Pads
 
-## Step 17: Place Friction Pads on Base
+## Step 18: Place Friction Pads on Base
 
 ![friction pads installed](https://lh3.googleusercontent.com/pw/AIL4fc9at4wIWQH0lnWBbWhNOsybppvn7eG98WloCl7TqUNH5I_tQ-bprm9cT5iy_3n5FuFSKCx0mAm_nYquFBrcfDctgTbWvzJyrwUsR7CSmoBpacKS9PgiEKsK6sOomAz8rBoMmOIoRpDd91DOEmsc6KsY=w1033-h775-s-no?authuser=0)
 - Do your best not to cover the screw holes with the friction pads, as this will make opening the case more difficult in the future.
 
-## Step 18: Insert the ball
+## Step 19: Insert the ball
 
 ![ball in case](https://lh3.googleusercontent.com/pw/AIL4fc_v3rGcrEshrRvIKcmJqjYXqJjULNFlgx8v1j9rOPgi9hJOhmdpvj3_65gIX0UzgcjRaRFv46Wuc2omH5nMzAh9BuDEkIOxerbp7Af1ox5CEu4AnCdRa1AiJhL-20ehFOjU61fuEXblNM5kReyks41h=w1033-h775-s-no?authuser=0)
-## Step 19: Peel and stick the logo to the Top
+
+## Step 20: Peel and stick the logo to the Top
 
 ![logo](https://lh3.googleusercontent.com/pw/ADCreHeqkMCpaURFHVMtVUhNOK22PPSPYF6FISdpbE-yzzh9Q6jIFwiIiZZv0gwiuAgsxB0uN9-9JAVcW3NefMnCiTGM7qkrOEKH_z41lAyyqdQlGFyG4BelpG6Vhp7nTvnrsegWuTRYxZRZtTkbxnlJouYU=w1033-h775-s-no?authuser=0)
 This isn't strictly necessary, but we think it looks nice.
 
-## Step 20: Verify that the Ploopy Adept Trackball is working correctly
+## Step 21: Verify that the Ploopy Adept Trackball is working correctly
 
 Plug the trackball into your computer. If you move the ball, it should move the cursor.
 
-## Step 21: Spin the ball to break in the bearings
+## Step 22: Spin the ball to break in the bearings
 
 The bearings are a bit scratchy when they're new. To prevent them from jumping around during initial use, spin the ball with some Latin dance vigour for about three minutes. That should be enough to break them in.
 
 The bearings will take about a week to become fully broken-in.
 
-## Step 22: All done!
+## Step 23: All done!
 
 Congrats, you finished building the Ploopy Adept Trackball!
 
 It's done! Love it, use it, but don't you dare abuse it!
 
 ## FAQ
-
-### Some buttons seem "sticky", or are too low, or are permanently clicking. What do I do?
-
-Sometimes, the buttons on the Top need to be adjusted so that the distance between the button and the switch on the PCB are correct. You can do this either when the Top is installed or when it's removed.
-
-The buttons can be adjusted quite far without breaking, but still, **do this slowly**. Don't move the buttons too far at one time.
-
-[Videos of how to adjust the Top are here.](https://imgur.com/a/fixing-adept-button-distance-aBIKwlo) We recommended trying to fix it with the Top off, as this has the lowest possibility of damaging the Top. Adjusting the Top when the Top is installed is only recommended if you have the capability of reprinting your own Top in case you break this one.
 
 ### I've plugged in the Adept, but none of the buttons are working, and the cursor isn't working. What's wrong?
 
